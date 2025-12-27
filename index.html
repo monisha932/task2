@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Player UI</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #141E30, #243B55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.player {
+    width: 320px;
+    background: #111;
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.album {
+    width: 220px;
+    height: 220px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: transform 0.6s ease;
+}
+
+.album img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.album:hover {
+    transform: rotate(360deg);
+}
+
+.song-info {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.song-info h3 {
+    font-size: 18px;
+}
+
+.song-info p {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.progress {
+    margin: 20px 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.progress-bar span {
+    display: block;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(90deg, #00f260, #0575e6);
+    transition: width 0.4s ease;
+}
+
+.progress-bar:hover span {
+    width: 65%;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #00f260;
+    transform: scale(1.1);
+}
+
+.play {
+    width: 60px;
+    height: 60px;
+    background: #00f260;
+}
+
+.play:hover {
+    background: #0575e6;
+}
+
+.volume {
+    margin-top: 15px;
+}
+
+.volume-bar {
+    width: 100%;
+    height: 5px;
+    background: #333;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.volume-bar span {
+    display: block;
+    width: 60%;
+    height: 100%;
+    background: #00f260;
+    transition: width 0.3s;
+}
+
+.volume-bar:hover span {
+    width: 80%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+    <div class="album">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d" alt="Album Art">
+    </div>
+
+    <div class="song-info">
+        <h3>Blinding Lights</h3>
+        <p>The Weeknd</p>
+    </div>
+
+    <div class="progress">
+        <div class="progress-bar">
+            <span></span>
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="btn">⏮</div>
+        <div class="btn play">▶</div>
+        <div class="btn">⏭</div>
+    </div>
+
+    <div class="volume">
+        <div class="volume-bar">
+            <span></span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
